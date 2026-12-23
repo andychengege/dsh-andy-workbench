@@ -1,0 +1,31 @@
+{
+  "name": "dsh-andy-workbench",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Workplace workbench for DeepSeek Harness: off-work countdown, sticky notes, pomodoro timer and daily review.",
+  "license": "MIT",
+  "author": "andychengege",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andychengege/dsh-andy-workbench.git"
+  },
+  "homepage": "https://github.com/andychengege/dsh-andy-workbench#readme",
+  "bugs": "https://github.com/andychengege/dsh-andy-workbench/issues",
+  "keywords": ["dsh-plugin", "deepseek-harness", "workbench"],
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=22.19"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": [] }
+  }
+}
