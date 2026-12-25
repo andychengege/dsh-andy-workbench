@@ -12,6 +12,9 @@
   "homepage": "https://github.com/andychengege/dsh-andy-workbench#readme",
   "bugs": "https://github.com/andychengege/dsh-andy-workbench/issues",
   "keywords": ["dsh-plugin", "deepseek-harness", "workbench"],
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  },
   "engines": {
     "dsh": "^0.3.0-rc.4",
     "node": ">=22.19"
