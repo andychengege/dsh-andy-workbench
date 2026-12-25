@@ -1,3 +1,85 @@
+# Dependencies and build noise
 node_modules/
 npm-debug.log*
+*.log
 .DS_Store
+
+# --- Secrets: never commit keys, tokens, passwords or credentials ---
+
+# environment files (example templates are allowed)
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+
+# private keys and certificates
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.ppk
+*.jks
+*.keystore
+*.keychain
+*.keychain-db
+*.kdbx
+*.1pux
+id_rsa
+id_rsa.*
+id_dsa
+id_dsa.*
+id_ecdsa
+id_ecdsa.*
+id_ed25519
+id_ed25519.*
+*.ssh-key
+
+# credential / secret / token files
+credentials.*
+credential.*
+secrets.*
+secret.*
+*.credentials
+*.secret
+*.secrets
+*.token
+*.tokens
+auth.json
+auth.yaml
+auth.yml
+token.json
+token.yaml
+token.txt
+tokens.json
+cookies.txt
+password*
+passwd*
+*.password
+*.passwd
+api-key.*
+api_key.*
+apikey.*
+.npmrc
+.pypirc
+.netrc
+.git-credentials
+.git-credentials.*
+.gitconfig.local
+*.kubeconfig
+kubeconfig
+*service-account*.json
+*serviceAccount*.json
+*.ovpn
+
+# DeepSeek Harness local credential store
+.credentials.yaml
+
+# local data and databases
+*.sqlite
+*.sqlite3
+*.db
+data/
+.aws/
+.gcp/
